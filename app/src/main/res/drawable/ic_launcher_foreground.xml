@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Та же планета, что и логотип на экране входа (NebulaLogo): r = 14, кольцо 30 × 8.7, наклон −18° -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- свечение -->
+    <path android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="54" android:centerY="54" android:gradientRadius="40">
+                <item android:offset="0" android:color="#6B8B7CFF" />
+                <item android:offset="1" android:color="#008B7CFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- кольцо: задняя половина (за планетой, приглушена) -->
+    <group android:pivotX="54" android:pivotY="54" android:rotation="-18">
+        <path
+            android:fillColor="#00000000"
+            android:strokeWidth="1.55"
+            android:strokeAlpha="0.45"
+            android:strokeLineCap="round"
+            android:pathData="M24,54 A30,8.7 0,0 1,84 54">
+            <aapt:attr name="android:strokeColor">
+                <gradient android:type="linear" android:startX="24" android:startY="45" android:endX="84" android:endY="63">
+                    <item android:offset="0" android:color="#F2FFFFFF" />
+                    <item android:offset="1" android:color="#B34FC3F7" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+
+    <!-- планета: градиент акцента -->
+    <path android:pathData="M54,54m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="40" android:startY="40" android:endX="68" android:endY="68">
+                <item android:offset="0" android:color="#FF8B7CFF" />
+                <item android:offset="1" android:color="#FF4FC3F7" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- блик -->
+    <path android:pathData="M54,54m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="48.4" android:centerY="47.7" android:gradientRadius="12.6">
+                <item android:offset="0" android:color="#8CFFFFFF" />
+                <item android:offset="1" android:color="#00FFFFFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- тень -->
+    <path android:pathData="M54,54m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="49.8" android:centerY="49.8" android:gradientRadius="21">
+                <item android:offset="0" android:color="#00000000" />
+                <item android:offset="1" android:color="#59000000" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- кольцо: передняя половина + спутник -->
+    <group android:pivotX="54" android:pivotY="54" android:rotation="-18">
+        <path
+            android:fillColor="#00000000"
+            android:strokeWidth="1.55"
+            android:strokeLineCap="round"
+            android:pathData="M24,54 A30,8.7 0,0 0,84 54">
+            <aapt:attr name="android:strokeColor">
+                <gradient android:type="linear" android:startX="24" android:startY="45" android:endX="84" android:endY="63">
+                    <item android:offset="0" android:color="#F2FFFFFF" />
+                    <item android:offset="1" android:color="#B34FC3F7" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- спутник (как в логотипе — на передней части кольца, справа) -->
+        <path android:fillColor="#2EFFFFFF" android:pathData="M77,59.6m-6.7,0a6.7,6.7 0,1 1,13.4 0a6.7,6.7 0,1 1,-13.4 0" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M77,59.6m-2.25,0a2.25,2.25 0,1 1,4.5 0a2.25,2.25 0,1 1,-4.5 0" />
+    </group>
+</vector>

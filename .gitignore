@@ -1,0 +1,18 @@
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+captures/
+
+# личные настройки и резервные копии (не публикуем)
+config-backup/
+# сборки и ключи подписи
+*.apk
+*.aab
+*.jks
+*.keystore
+release/
+.DS_Store
